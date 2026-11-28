@@ -9,6 +9,20 @@ Esta guía cubre el **montaje en banco sobre dos protoboards**, las **verificaci
 
 > **Alcance de esta sesión:** Todo se arma y valida sobre protoboard. **No fijar ni pegar cables todavía a la maqueta definitiva** hasta aprobar las 4 pruebas de banco.
 
+### Láminas para el montaje
+
+La [vista completa en dos protoboards](imagenes_montaje/07_montaje_completo_en_protoboards.png) muestra la ubicación de los componentes y el recorrido de los jumpers. En la [lámina pin a pin](imagenes_montaje/06_esp32_protoboard_pin_a_pin.png) se puede seguir cada uno de los 17 GPIO hasta su terminal. Las filas, columnas y posiciones de los componentes son una distribución de referencia. Confirme en sus piezas la continuidad de los rieles, la serigrafía de los módulos y el patillaje de ambos transistores.
+
+Para medir el divisor del MQ-9, deje libre GPIO34 durante el paso S2. El jumper entre el punto de prueba y GPIO34 aparece instalado en la vista completa, que representa el circuito después de verificar la tensión.
+
+| Detalle | Lámina |
+| --- | --- |
+| Alimentación y tierra común | [Bahía y rieles](imagenes_montaje/02_bahia_y_rieles.png) |
+| Ocho LED, pantalla y pulsadores | [Cruce, OLED y botones](imagenes_montaje/03_cruce_oled_y_botones.png) |
+| Dos etapas con 2N2222 | [Farola y solicitud peatonal](imagenes_montaje/04_farola_y_solicitud.png) |
+| Divisor y punto de prueba | [Sensores y buzzer](imagenes_montaje/05_sensores_y_buzzer.png) |
+| Distribución en la base de MDF | [Vista ilustrativa de la maqueta](imagenes_montaje/01_vista_maqueta.png) |
+
 ---
 
 ## 1. Lista de materiales (BOM)
